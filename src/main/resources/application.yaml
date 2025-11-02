@@ -1,0 +1,24 @@
+server:
+  port: 8095
+# server.port=8095
+
+spring:
+  application:
+    name: user
+
+    # spring.application.name=user
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/emma?serverTimezone=Asia/Seoul&characterEncoding=UTF-8 #스키마이름 작성
+    username: root
+    password: 1234
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+# ddl-auto : create(초기개발시), update, validate, none(default- mySQL과 완벽하게 동일하게 작성했을 시)
+  jpa:
+    hibernate:
+      ddl-auto: validate #entity클래스와 테이블이 정상적으로 매핑하는지 검사, 컬럼이 존재하지 않으면 예외처리
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect

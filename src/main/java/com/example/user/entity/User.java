@@ -1,5 +1,6 @@
 package com.example.user.entity;
 
+import com.example.user.dto.LoginUserResponseDTO;
 import com.example.user.dto.SignupUserDTO;
 import jakarta.persistence.*;
 import lombok.*;
@@ -58,6 +59,7 @@ public class User {
         ROLE_USER
     }
 
+    // dto에 넣으면 무거워져서 user에 넣기
     public static User fromDTO(SignupUserDTO dto){
         User user = new User();
         user.setEmail(dto.getEmail());
@@ -65,6 +67,13 @@ public class User {
         user.setNickname(dto.getNickname());
 
         return user;
+    }
+    public static LoginUserResponseDTO toLoginUserResponse(User user){
+        LoginUserResponseDTO dto = new LoginUserResponseDTO();
+        dto.setId(user.getId());
+        dto.setEmail(user.getEmail());
+        dto.setNickname(user.getNickname());
+        return dto;
     }
 }
 

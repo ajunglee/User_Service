@@ -11,6 +11,6 @@ import java.util.Optional;
 @Repository
 public interface UserRepository extends JpaRepository<User, Long> {
     Optional<User> findByEmail(String email); // email 정보를 주어 해당 사용자를 찾는 함수
-    boolean existsByEmail(String email);
+    boolean existsByEmail(String email); // 있는지 없는지 true false만 반환
 
 }

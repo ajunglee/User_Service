@@ -9,7 +9,7 @@ spring:
     # spring.application.name=user
 
   datasource:
-    url: jdbc:mysql://localhost:3306/emma?serverTimezone=Asia/Seoul&characterEncoding=UTF-8 #스키마이름 작성
+    url: jdbc:mysql://localhost:3306/emma?serverTimezone=Asia/Seoul&characterEncoding=UTF-8 #스키마름 작성
     username: root
     password: 1234
     driver-class-name: com.mysql.cj.jdbc.Driver
